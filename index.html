@@ -4,6 +4,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- GitHub Pages serves no custom headers, so the CSP lives here. The
+       forecast is now same-origin (both sites are on renevinaya.github.io),
+       leaving only the LGL measurements API to allow explicitly. -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self' https://d1ppjuhp1nvtc2.cloudfront.net/" />
   <title>Pollen in Munich</title>
   <script type="module" src="/src/main.ts"></script>
 </head>

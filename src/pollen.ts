@@ -23,7 +23,7 @@ interface IForecastResponse {
     measurements: IPollenMeasurement[]
 }
 
-const FORECAST_URL = 'https://d1jw9x27ug54c1.cloudfront.net/forecast.json'
+const FORECAST_URL = 'https://renevinaya.github.io/muc-pollen-forecast/forecast.json'
 
 const roundTime = (exact: number) => {
     // Rounds time down to last 15 minutes, which makes the request more reliable, since measurements are taken every 3h with a delay of 2h. So we want to make sure to only request measurements that are already available.

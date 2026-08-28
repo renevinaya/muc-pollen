@@ -36,3 +36,19 @@ npm run build
 ```
 
 Output is written to `dist/`.
+
+## Deployment
+
+Pushing to `main` triggers `.github/workflows/pages.yml`, which builds the app
+and publishes `dist/` to GitHub Pages:
+
+<https://renevinaya.github.io/muc-pollen/>
+
+Because the site is served from a subpath, `vite.config.ts` sets
+`base: '/muc-pollen/'`.
+
+Pages cannot set response headers, so the Content-Security-Policy that
+`customHttp.yml` previously supplied on AWS Amplify now lives in a
+`<meta http-equiv>` tag in `index.html`. The forecast is fetched from
+`renevinaya.github.io/muc-pollen-forecast/`, which is the same origin as the
+app, so only the LGL measurements API needs allowing explicitly.
