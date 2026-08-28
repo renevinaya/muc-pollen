@@ -48,8 +48,8 @@ const t = computed(() => {
         <a href="https://www.dwd.de/" class="has-text-white">DWD</a>,
         <a href="https://modis.ornl.gov/" class="has-text-white">NASA ORNL DAAC (MODIS)</a>.
       </p>
-      <p>{{ t('hostedBy') }} <a href="https://aws.amazon.com/" class="has-text-white">Amazon</a>, <a
-          href="https://d1.awsstatic.com/legal/aws-gdpr/AWS_GDPR_DPA.pdf" class="has-text-white">{{ t('privacyRegulations') }}</a>.</p>
+      <p>{{ t('hostedBy') }} <a href="https://pages.github.com/" class="has-text-white">GitHub</a>, <a
+          href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" class="has-text-white">{{ t('privacyRegulations') }}</a>.</p>
     </div>
   </footer>
 </template>
