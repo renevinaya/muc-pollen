@@ -47,6 +47,9 @@ and publishes `dist/` to GitHub Pages:
 Because the site is served from a subpath, `vite.config.ts` sets
 `base: '/muc-pollen/'`.
 
+One-time setup: **Settings → Pages → Source: GitHub Actions**. This cannot be
+automated — `GITHUB_TOKEN` is not permitted to create a Pages site.
+
 Pages cannot set response headers, so the Content-Security-Policy that
 `customHttp.yml` previously supplied on AWS Amplify now lives in a
 `<meta http-equiv>` tag in `index.html`. The forecast is fetched from
