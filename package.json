@@ -11,15 +11,15 @@
   "dependencies": {
     "bulma": "^1.0.4",
     "chart.js": "^4.5.1",
-    "vue": "^3.5.26"
+    "vue": "^3.5.42"
   },
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^8.0.0",
-    "@vitejs/plugin-vue": "^6.0.3",
+    "@vitejs/plugin-vue": "^6.0.8",
     "postcss-prune-var": "^1.1.2",
-    "sass-embedded": "^1.97.1",
-    "typescript": "^6.0.2",
-    "vite": "^8.0.7",
-    "vue-tsc": "^3.2.1"
+    "sass-embedded": "^1.103.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.2.2",
+    "vue-tsc": "^3.3.11"
   }
 }
