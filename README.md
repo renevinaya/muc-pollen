@@ -50,8 +50,7 @@ Because the site is served from a subpath, `vite.config.ts` sets
 One-time setup: **Settings → Pages → Source: GitHub Actions**. This cannot be
 automated — `GITHUB_TOKEN` is not permitted to create a Pages site.
 
-Pages cannot set response headers, so the Content-Security-Policy that
-`customHttp.yml` previously supplied on AWS Amplify now lives in a
+Pages cannot set response headers, so the Content-Security-Policy lives in a
 `<meta http-equiv>` tag in `index.html`. The forecast is fetched from
 `renevinaya.github.io/muc-pollen-forecast/`, which is the same origin as the
 app, so only the LGL measurements API needs allowing explicitly.
