@@ -25,7 +25,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Abies': {
         'de': 'Tanne',
         'en': 'Fir',
-        'ja': 'モミ属'
+        'ja': 'モミ'
     },
     'Acer': {
         'de': 'Ahorn',
@@ -40,7 +40,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Alnus': {
         'de': 'Erle',
         'en': 'Alder',
-        'ja': 'ハンノキ属'
+        'ja': 'ハンノキ'
     },
     'Ambrosia': {
         'de': 'Traubenkräuter',
@@ -60,7 +60,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Betula': {
         'de': 'Birke',
         'en': 'Birch',
-        'ja': 'カバノキ属'
+        'ja': 'シラカンバ'
     },
     'Carpinus': {
         'de': 'Hainbuchen',
@@ -70,7 +70,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Castanea': {
         'de': 'Kastanien',
         'en': 'Chestnut',
-        'ja': 'クリ属'
+        'ja': 'クリ'
     },
     'Chenopodium': {
         'de': 'Gänsefüße',
@@ -80,7 +80,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Corylus': {
         'de': 'Hasel',
         'en': 'Hazel',
-        'ja': 'ハシバミ属'
+        'ja': 'ハシバミ'
     },
     'Cruciferae': {
         'de': 'Kreuzblütler',
@@ -95,17 +95,17 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Erica': {
         'de': 'Heidekräuter',
         'en': 'Heath',
-        'ja': 'エリカ属'
+        'ja': 'エリカ'
     },
     'Fagus': {
         'de': 'Buche',
         'en': 'Beech',
-        'ja': 'ブナ属'
+        'ja': 'ブナ'
     },
     'Fraxinus': {
         'de': 'Esche',
         'en': 'Ash',
-        'ja': 'トネリコ属'
+        'ja': 'トネリコ'
     },
     'Fungus': {
         'de': 'Schimmel',
@@ -115,17 +115,17 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Galium': {
         'de': 'Labkräuter',
         'en': 'Bedstraw',
-        'ja': 'キバナカワラマツバ'
+        'ja': 'ヤエムグラ'
     },
     'Humulus': {
         'de': 'Hopfen',
         'en': 'Hops',
-        'ja': 'ホップ属'
+        'ja': 'ホップ'
     },
     'Impatiens': {
         'de': 'Springkraut',
         'en': 'Balsam',
-        'ja': 'ツリフネソウ属'
+        'ja': 'ツリフネソウ'
     },
     'Juglans': {
         'de': 'Walnuss',
@@ -135,12 +135,12 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Larix': {
         'de': 'Lärchen',
         'en': 'Larch',
-        'ja': 'カラマツ属'
+        'ja': 'カラマツ'
     },
     'Picea': {
         'de': 'Fichten',
         'en': 'Spruce',
-        'ja': 'トウヒ属'
+        'ja': 'トウヒ'
     },
     'Pinaceae': {
         'de': 'Kieferngewächse',
@@ -150,12 +150,12 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Pinus': {
         'de': 'Kiefern',
         'en': 'Pine',
-        'ja': 'マツ属'
+        'ja': 'マツ'
     },
     'Plantago': {
         'de': 'Wegerich',
         'en': 'Plantain',
-        'ja': 'オオバコ属'
+        'ja': 'オオバコ'
     },
     'Platanus': {
         'de': 'Platanen',
@@ -195,7 +195,7 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Sambucus': {
         'de': 'Holunder',
         'en': 'Elder',
-        'ja': 'ニワトコ属'
+        'ja': 'ニワトコ'
     },
     'Secale': {
         'de': 'Roggen',
@@ -205,22 +205,22 @@ export const translations: { [id: string]: ITranslationRaw } = {
     'Taxus': {
         'de': 'Eibe',
         'en': 'Yew',
-        'ja': 'イチイ属'
+        'ja': 'イチイ'
     },
     'Tilia': {
         'de': 'Linden',
         'en': 'Linden',
-        'ja': 'シナノキ属'
+        'ja': 'シナノキ'
     },
     'Ulmus': {
         'de': 'Ulmen',
         'en': 'Elm',
-        'ja': 'ハルニレ'
+        'ja': 'ニレ'
     },
     'Urtica': {
         'de': 'Brennnessel',
         'en': 'Nettle',
-        'ja': 'イラクサ属'
+        'ja': 'イラクサ'
     }
 }
 
@@ -228,19 +228,19 @@ export const ui: Record<string, ITranslation> = {
     'title': {
         'de': 'Pollen in München',
         'en': 'Pollen in Munich',
-        'ja': 'ミュンヘンの花粉',
+        'ja': 'ミュンヘンの花粉情報',
         'la': 'Pollen Monacense'
     },
     'noPollen': {
         'de': 'Derzeit kein Pollenflug in München!',
         'en': 'Currently no pollen in Munich!',
-        'ja': '現在ミュンヘンでは花粉は飛んでいません！',
+        'ja': '現在、ミュンヘンでは花粉は飛散していません',
         'la': 'Nunc nullum pollen Monaci!'
     },
     'error': {
         'de': 'Ein Fehler ist aufgetreten!',
         'en': 'An error occurred!',
-        'ja': 'エラーが発生しました！',
+        'ja': 'エラーが発生しました',
         'la': 'Error accidit!'
     },
     'tryAgain': {
@@ -252,31 +252,31 @@ export const ui: Record<string, ITranslation> = {
     'noMeasurement': {
         'de': 'Pollenmessung derzeit nicht verfügbar',
         'en': 'Pollen measurement currently not available',
-        'ja': '花粉測定は現在利用できません',
+        'ja': '現在、花粉の観測データはありません',
         'la': 'Mensura pollinis nunc non praesto est'
     },
     'madeBy': {
         'de': 'Erstellt von',
         'en': 'Made by',
-        'ja': '作成者：',
+        'ja': '制作:',
         'la': 'Fecit'
     },
     'withDataFrom': {
         'de': 'mit Daten von',
         'en': 'with data from',
-        'ja': '、データ提供：',
+        'ja': '/ データ提供:',
         'la': 'cum datis ex'
     },
     'hostedBy': {
         'de': 'Gehostet von',
         'en': 'Hosted by',
-        'ja': 'ホスティング：',
+        'ja': 'ホスティング:',
         'la': 'Hospitatur ab'
     },
     'privacyRegulations': {
         'de': 'Datenschutzbestimmungen',
         'en': 'data privacy regulations',
-        'ja': 'のデータプライバシー規約を確認してください',
+        'ja': 'プライバシーポリシー',
         'la': 'normas secreti datorum'
     },
     'forecast': {
