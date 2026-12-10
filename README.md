@@ -13,7 +13,6 @@ A web app that displays current pollen levels and forecasts for Munich as an int
 
 - [Vue 3](https://vuejs.org/) + TypeScript
 - [Chart.js](https://www.chartjs.org/) for charting
-- [D3](https://d3js.org/) for color interpolation
 - [Bulma](https://bulma.io/) for styling
 - [Vite](https://vitejs.dev/) for build tooling
 
