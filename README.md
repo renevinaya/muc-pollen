@@ -49,6 +49,23 @@ Because the site is served from a subpath, `vite.config.ts` sets
 One-time setup: **Settings → Pages → Source: GitHub Actions**. This cannot be
 automated — `GITHUB_TOKEN` is not permitted to create a Pages site.
 
+## Dependency updates
+
+Dependabot (`.github/dependabot.yml`) checks the npm packages and the workflow
+actions every Monday. Minor and patch updates arrive as one grouped PR per
+ecosystem; major updates get a PR each. TypeScript stays on 6.x, because
+vue-tsc needs the JavaScript API that TypeScript 7 no longer ships.
+
+`.github/workflows/dependabot.yml` builds every Dependabot PR (including the
+`vue-tsc` type check) and, if the build passes, squash-merges minor and patch
+updates and starts the Pages deployment. A merge made with `GITHUB_TOKEN` does
+not trigger `pages.yml` on its own, so the workflow dispatches it. Major
+updates stay open for review.
+
+One-time setup: **Settings → Advanced Security → Dependabot security updates:
+Enable**, so security fixes arrive as PRs right away instead of with the next
+weekly run. They are merged the same way.
+
 Pages cannot set response headers, so the Content-Security-Policy lives in a
 `<meta http-equiv>` tag in `index.html`. The forecast is fetched from
 `renevinaya.github.io/muc-pollen-forecast/`, which is the same origin as the

@@ -1,0 +1,30 @@
+# Dependabot keeps package.json, package-lock.json and the workflow actions up
+# to date. .github/workflows/dependabot.yml builds every Dependabot PR and
+# merges minor and patch updates once the build passes; major updates stay
+# open for review.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      # One PR for all minor and patch updates, instead of one per package.
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # vue-tsc needs TypeScript's JavaScript API, which TypeScript 7 (the
+      # native compiler) no longer ships. Stay on 6.x until vue-tsc supports 7.
+      - dependency-name: typescript
+        versions: [">=7"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      actions:
+        update-types: [minor, patch]
