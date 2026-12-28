@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "bulma": "^1.0.4",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "vue": "^3.5.48"
   },
   "devDependencies": {
@@ -19,8 +19,8 @@
     "postcss-prune-var": "^1.1.2",
     "sass-embedded": "^1.109.0",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4",
-    "vue-tsc": "^3.4.3"
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.4"
   },
   "overrides": {
     "postcss-prune-var": {
